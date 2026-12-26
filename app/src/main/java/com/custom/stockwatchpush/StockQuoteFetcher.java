@@ -87,7 +87,7 @@ public class StockQuoteFetcher {
             conn.disconnect();
         }
 
-        String timeStr = new SimpleDateFormat("HH:mm", Locale.getDefault()).format(new Date());
+        String timeStr = new SimpleDateFormat("HH:mm:ss", Locale.getDefault()).format(new Date());
         String title = timeStr + " 自选行情";
         List<String> rows = new ArrayList<>();
 
