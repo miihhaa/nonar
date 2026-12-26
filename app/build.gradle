@@ -10,8 +10,8 @@ android {
         applicationId "com.custom.stockwatchpush"
         minSdk 26
         targetSdk 34
-        versionCode 1
-        versionName "1.0"
+        versionCode 2
+        versionName "1.1"
     }
 
     buildTypes {
@@ -28,5 +28,5 @@ android {
 }
 
 dependencies {
-    // 零第三方依赖，纯原生 Android SDK，编译快、包体小于 100KB
+    // 零第三方依赖，纯原生 Android SDK
 }
