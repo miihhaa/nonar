@@ -20,7 +20,7 @@
         <EditText
             android:id="@+id/etWatchlist"
             android:layout_width="match_parent"
-            android:layout_height="150dp"
+            android:layout_height="140dp"
             android:gravity="top|start"
             android:inputType="textMultiLine"
             android:background="@android:drawable/edit_text"
@@ -43,7 +43,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="推送间隔（秒）"
+                    android:text="推送间隔（秒，最低15）"
                     android:textStyle="bold"
                     android:textSize="13sp" />
 
@@ -52,7 +52,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="number"
-                    android:text="300" />
+                    android:text="60" />
             </LinearLayout>
 
             <LinearLayout
@@ -83,14 +83,14 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:checked="true"
+            android:checked="false"
             android:text="仅在 A 股交易时段推送（工作日 09:25-11:32 / 13:00-15:02）" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
-            android:layout_marginTop="14dp">
+            android:layout_marginTop="12dp">
 
             <Button
                 android:id="@+id/btnStart"
@@ -109,12 +109,28 @@
                 android:text="停止监控" />
         </LinearLayout>
 
-        <Button
-            android:id="@+id/btnTest"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="立即抓取并测试推送一条" />
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnTest"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="立即测试推送" />
+
+            <Button
+                android:id="@+id/btnBattery"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="申请忽略电池优化" />
+        </LinearLayout>
 
         <TextView
             android:id="@+id/tvStatus"
@@ -123,9 +139,7 @@
             android:layout_marginTop="14dp"
             android:padding="10dp"
             android:background="#F2F4F7"
-            android:text="状态：未运行
-
-提示：请在「荣耀运动健康 -> 消息通知」中勾选本应用，并在手机电池设置中允许后台运行。"
+            android:text="状态：未运行"
             android:textSize="13sp" />
 
     </LinearLayout>
